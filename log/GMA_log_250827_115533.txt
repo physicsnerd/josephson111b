@@ -1,0 +1,46 @@
+2025-08-27T11:55:33|CRITICAL|root|Unhandled exception: Traceback (most recent call last):
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\hardware.py", line 121, in enable_connection
+    raise err
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\hardware.py", line 117, in enable_connection
+    self.disconnect()
+  File "c:\Users\Auden\Dropbox\PC (2)\Documents\Jupyter\phys 111b\Segre-Internship\gammaray111b\GMAMicroscope\ScopeFoundryHW\ADS.py", line 86, in disconnect
+    device.close(self.handle)
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\WF_SDK\device.py", line 238, in close
+    if device_data.handle != 0:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'handle'
+
+2025-08-27T11:55:33|CRITICAL|root|Unhandled exception: Traceback (most recent call last):
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\hardware.py", line 121, in enable_connection
+    raise err
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\hardware.py", line 117, in enable_connection
+    self.disconnect()
+  File "c:\Users\Auden\Dropbox\PC (2)\Documents\Jupyter\phys 111b\Segre-Internship\gammaray111b\GMAMicroscope\ScopeFoundryHW\ADS.py", line 86, in disconnect
+    device.close(self.handle)
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\WF_SDK\device.py", line 238, in close
+    if device_data.handle != 0:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'handle'
+
+2025-08-27T11:55:34|INFO|FancyApp|proposed values default_settings.ini
+2025-08-27T11:55:34|INFO|FancyApp|settings loaded from default_settings.ini
+2025-08-27T17:44:46|CRITICAL|root|Unhandled exception: Traceback (most recent call last):
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\measurement.py", line 38, in run
+    self.measurement._thread_run()
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\ScopeFoundry\measurement.py", line 251, in _thread_run
+    self.run()
+  File "c:\Users\Auden\Dropbox\PC (2)\Documents\Jupyter\phys 111b\Segre-Internship\gammaray111b\GMAMicroscope\measurements\scope_read.py", line 35, in run
+    hw.open_scope(buffer_size=buffer_size, sample_freq=sampling_freq)
+  File "c:\Users\Auden\Dropbox\PC (2)\Documents\Jupyter\phys 111b\Segre-Internship\gammaray111b\GMAMicroscope\ScopeFoundryHW\ADS.py", line 33, in open_scope
+    scope.open(self.handle, buffer_size=buffer_size, sampling_frequency=sample_freq)
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\WF_SDK\scope.py", line 63, in open
+    check_error()
+  File "C:\Users\Auden\AppData\Local\Programs\Python\Python312\Lib\site-packages\WF_SDK\device.py", line 229, in check_error
+    raise error(err_msg, err_func, err_inst)
+WF_SDK.device.error: Error: scope -> open -> DptiIO failed ERC:7 out:56 in:0
+Analog In config failed.
+FDwfAnalogInChannelEnableSet
+
+
+2025-08-27T18:03:03|INFO|FancyApp|on_close
+2025-08-27T18:03:03|INFO|FancyApp|disconnecting ads
